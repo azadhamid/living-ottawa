@@ -1,0 +1,109 @@
+{
+  "v": 1,
+  "id": "ottawa",
+  "name": "Ottawa",
+  "region": "Ottawa–Gatineau",
+  "title": "Living Ottawa",
+  "by": {
+    "name": "Hamid Azad",
+    "url": "https://github.com/azadhamid"
+  },
+  "description": "Explore the Ottawa River, Parliament Hill and the Rideau Canal in a 3D miniature of Canada’s capital built from open data.",
+  "tz": "America/Toronto",
+  "center": {
+    "lat": 45.4215,
+    "lon": -75.6972
+  },
+  "bounds": {
+    "south": 45.3315,
+    "west": -75.825,
+    "north": 45.5115,
+    "east": -75.5694
+  },
+  "air": {
+    "lat": 45.42,
+    "lon": -75.7,
+    "nm": 40
+  },
+  "view": {
+    "open": {
+      "x": 0,
+      "z": 0,
+      "dist": 4200,
+      "az": 345,
+      "tilt": 33
+    },
+    "openPhone": {
+      "x": 0,
+      "z": 0,
+      "dist": 6200,
+      "az": 345,
+      "tilt": 36
+    }
+  },
+  "places": [
+    [
+      "Parliament Hill",
+      {
+        "x": -220,
+        "z": -360,
+        "dist": 1850,
+        "az": 155,
+        "tilt": 28
+      }
+    ],
+    [
+      "Rideau Canal locks",
+      {
+        "x": 170,
+        "z": -440,
+        "dist": 1250,
+        "az": 175,
+        "tilt": 38
+      }
+    ],
+    [
+      "ByWard Market",
+      {
+        "x": 690,
+        "z": -660,
+        "dist": 1500,
+        "az": 230,
+        "tilt": 40
+      }
+    ],
+    [
+      "University of Ottawa",
+      {
+        "x": 1120,
+        "z": -160,
+        "dist": 2300,
+        "az": 320,
+        "tilt": 38
+      }
+    ],
+    [
+      "Dow’s Lake",
+      {
+        "x": -940,
+        "z": 2940,
+        "dist": 3100,
+        "az": 25,
+        "tilt": 40
+      }
+    ],
+    [
+      "Ottawa–Gatineau",
+      {
+        "x": 0,
+        "z": 0,
+        "dist": 22000,
+        "az": 0,
+        "tilt": 55
+      }
+    ]
+  ],
+  "text": {
+    "standing": "An independent project by Hamid Azad. Built on Living Boston by Philip Anderson. Not for navigation or safety decisions."
+  }
+}
