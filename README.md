@@ -2,7 +2,9 @@
 
 An open-data 3D model of Canada’s capital, maintained by [Hamid Azad](https://github.com/azadhamid).
 
-**In development** · [Ottawa configuration](cities/ottawa) · [Living World submission](https://github.com/RealMithrandir/living-world/issues/26)
+**Explore Living Ottawa** · [Ottawa configuration](cities/ottawa) · [Living World submission](https://github.com/RealMithrandir/living-world/issues/26)
+
+The hosted edition includes 1,944 map tiles, simulated road traffic and a lightweight view for browsers without WebGL 2. The static edition source changes include the hosting instructions and the lightweight map generator. This repository retains the full server for local development.
 
 The opening view looks north across downtown toward the Ottawa River. Six saved views take you to Parliament Hill, the Rideau Canal locks, ByWard Market, the University of Ottawa, Dow’s Lake and the wider Ottawa–Gatineau area.
 
