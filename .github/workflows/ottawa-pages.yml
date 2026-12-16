@@ -1,0 +1,36 @@
+name: Publish Living Ottawa
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'cities/ottawa/ottawa-*'
+      - '.github/workflows/ottawa-pages.yml'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: ottawa-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: Assemble and check the Ottawa map
+        run: |
+          mkdir public
+          cat cities/ottawa/ottawa-city.gz.* | tar xz -C public
+          tar xzf cities/ottawa/ottawa-web.tar.gz -C public
+          test -s public/index.html
+          test -s public/city/meta.json
+          test "$(find public/city -mindepth 2 -name '*.bin' | wc -l)" -eq 1944
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+      - id: deploy
+        uses: actions/deploy-pages@v4
